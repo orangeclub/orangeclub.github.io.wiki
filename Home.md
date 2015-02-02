@@ -1,1 +1,3 @@
-Welcome to the orangeclub.github.io wiki!
+欢迎来到橘社Wiki。
+
+这里用于存放橘社成员共同整理的资料。
